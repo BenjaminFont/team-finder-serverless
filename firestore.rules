@@ -2,7 +2,13 @@ rules_version = '2';
 
 service cloud.firestore {
   match /databases/{database}/documents {
-    // Default: deny all access
+    // Players collection - public read, no write until auth is set up
+    match /players/{playerId} {
+      allow read: if true;
+      allow write: if false;  // Phase 3 will add admin auth check
+    }
+
+    // Default deny for everything else
     match /{document=**} {
       allow read, write: if false;
     }
