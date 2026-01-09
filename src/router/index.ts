@@ -44,6 +44,12 @@ const router = createRouter({
       component: () => import('../views/AdminView.vue'),
       meta: { requiresAuth: true },
     },
+    {
+      path: '/admin/add-player',
+      name: 'admin-add-player',
+      component: () => import('../views/AddPlayerView.vue'),
+      meta: { requiresAuth: true },
+    },
   ],
 })
 

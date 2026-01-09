@@ -23,6 +23,16 @@ async function handleLogout() {
           <p>Logged in as: <span class="font-medium text-gray-900">{{ user?.email }}</span></p>
         </div>
 
+        <!-- Actions -->
+        <div class="flex flex-wrap gap-3 mb-6">
+          <router-link
+            to="/admin/add-player"
+            class="px-4 py-2 border border-transparent rounded-md shadow-sm text-sm font-medium text-white bg-blue-600 hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500"
+          >
+            Add Player
+          </router-link>
+        </div>
+
         <button
           @click="handleLogout"
           class="px-4 py-2 border border-transparent rounded-md shadow-sm text-sm font-medium text-white bg-red-600 hover:bg-red-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-red-500"
