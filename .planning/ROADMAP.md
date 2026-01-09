@@ -17,7 +17,7 @@ None
 Decimal phases appear between their surrounding integers in numeric order.
 
 - [x] **Phase 1: Foundation** - Firebase project setup, Vue 3 scaffold, Tailwind config
-- [ ] **Phase 2: Data Model & Firestore** - Player schema, Firestore rules, CRUD operations
+- [x] **Phase 2: Data Model & Firestore** - Player schema, Firestore rules, CRUD operations
 - [ ] **Phase 3: Admin Authentication** - Firebase Auth setup, admin login, protected routes
 - [ ] **Phase 4: Player Management UI** - Admin CRUD interface for players with image upload
 - [ ] **Phase 5: Public Roster View** - Mobile-first player listing with ratings display
@@ -44,7 +44,7 @@ Plans:
 
 Plans:
 - [x] 02-01: Firestore setup and player schema
-- [ ] 02-02: Vue composables for player CRUD
+- [x] 02-02: Vue composables for player CRUD
 
 ### Phase 3: Admin Authentication
 **Goal**: Single admin can log in, protected routes guard admin-only pages
@@ -98,7 +98,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5 → 6
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Foundation | 2/2 | Complete | 2026-01-09 |
-| 2. Data Model & Firestore | 1/2 | In progress | - |
+| 2. Data Model & Firestore | 2/2 | Complete | 2026-01-09 |
 | 3. Admin Authentication | 0/2 | Not started | - |
 | 4. Player Management UI | 0/3 | Not started | - |
 | 5. Public Roster View | 0/2 | Not started | - |
