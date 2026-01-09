@@ -5,14 +5,15 @@ import { getAuth } from 'firebase/auth'
 
 // TODO: Replace these placeholder values with your actual Firebase project configuration
 // Get your config from: Firebase Console > Project Settings > General > Your apps > Web app
+
 const firebaseConfig = {
-  apiKey: 'YOUR_API_KEY',
-  authDomain: 'YOUR_PROJECT_ID.firebaseapp.com',
-  projectId: 'YOUR_PROJECT_ID',
-  storageBucket: 'YOUR_PROJECT_ID.appspot.com',
-  messagingSenderId: 'YOUR_MESSAGING_SENDER_ID',
-  appId: 'YOUR_APP_ID'
-}
+  apiKey: "AIzaSyA-geWhx6phG3za-h47sqTZGsoNwTHe4R8",
+  authDomain: "team-finder-bfbbf.firebaseapp.com",
+  projectId: "team-finder-bfbbf",
+  storageBucket: "team-finder-bfbbf.firebasestorage.app",
+  messagingSenderId: "541716075434",
+  appId: "1:541716075434:web:f0e53f1295bfa6504111d3"
+};
 
 // Initialize Firebase
 const app = initializeApp(firebaseConfig)
