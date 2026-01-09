@@ -32,7 +32,7 @@ Decimal phases appear between their surrounding integers in numeric order.
 **Plans**: TBD
 
 Plans:
-- [ ] 01-01: Firebase project and Vue 3 scaffold
+- [x] 01-01: Firebase project and Vue 3 scaffold
 - [ ] 01-02: Tailwind CSS and Firebase Hosting deployment
 
 ### Phase 2: Data Model & Firestore
@@ -97,7 +97,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5 → 6
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Foundation | 0/2 | Not started | - |
+| 1. Foundation | 1/2 | In progress | - |
 | 2. Data Model & Firestore | 0/2 | Not started | - |
 | 3. Admin Authentication | 0/2 | Not started | - |
 | 4. Player Management UI | 0/3 | Not started | - |
