@@ -65,7 +65,7 @@ Plans:
 **Plans**: TBD
 
 Plans:
-- [ ] 04-01: Player form with skill inputs
+- [x] 04-01: Player form with skill inputs
 - [ ] 04-02: Image upload to Firebase Storage
 - [ ] 04-03: Player list with edit/delete actions
 
@@ -100,6 +100,6 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5 → 6
 | 1. Foundation | 2/2 | Complete | 2026-01-09 |
 | 2. Data Model & Firestore | 2/2 | Complete | 2026-01-09 |
 | 3. Admin Authentication | 2/2 | Complete | 2026-01-09 |
-| 4. Player Management UI | 0/3 | Not started | - |
+| 4. Player Management UI | 1/3 | In progress | - |
 | 5. Public Roster View | 0/2 | Not started | - |
 | 6. Team Generation | 0/3 | Not started | - |
