@@ -1,20 +1,23 @@
 <script setup lang="ts">
 import { ref, watch } from 'vue'
-import { useRouter } from 'vue-router'
+import { useRouter, useRoute } from 'vue-router'
 import { useAuth } from '@/composables'
 
 const router = useRouter()
+const route = useRoute()
 const { isLoggedIn, isLoading, error, login } = useAuth()
 
 const email = ref('')
 const password = ref('')
 
-// Redirect if already logged in
+// Redirect if already logged in or after successful login
 watch(
   isLoggedIn,
   (loggedIn) => {
     if (loggedIn) {
-      router.push('/admin')
+      // Redirect to intended page or default to /admin
+      const redirect = route.query.redirect as string | undefined
+      router.push(redirect || '/admin')
     }
   },
   { immediate: true }
