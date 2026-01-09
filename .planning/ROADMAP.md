@@ -43,7 +43,7 @@ Plans:
 **Plans**: TBD
 
 Plans:
-- [ ] 02-01: Firestore setup and player schema
+- [x] 02-01: Firestore setup and player schema
 - [ ] 02-02: Vue composables for player CRUD
 
 ### Phase 3: Admin Authentication
@@ -98,7 +98,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5 → 6
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Foundation | 2/2 | Complete | 2026-01-09 |
-| 2. Data Model & Firestore | 0/2 | Not started | - |
+| 2. Data Model & Firestore | 1/2 | In progress | - |
 | 3. Admin Authentication | 0/2 | Not started | - |
 | 4. Player Management UI | 0/3 | Not started | - |
 | 5. Public Roster View | 0/2 | Not started | - |

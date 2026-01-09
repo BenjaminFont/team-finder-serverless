@@ -9,29 +9,30 @@ See: .planning/PROJECT.md (updated 2026-01-09)
 
 ## Current Position
 
-Phase: 1 of 6 (Foundation) — Complete
-Plan: 2 of 2 in current phase
-Status: Phase complete, ready for Phase 2
-Last activity: 2026-01-09 — Completed 01-02-PLAN.md
+Phase: 2 of 6 (Data Model & Firestore)
+Plan: 1 of 2 in current phase
+Status: In progress
+Last activity: 2026-01-09 — Completed 02-01-PLAN.md
 
-Progress: ██░░░░░░░░ 14%
+Progress: ███░░░░░░░ 21%
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 2
-- Average duration: 12.5 min
-- Total execution time: 0.4 hours
+- Total plans completed: 3
+- Average duration: 10.3 min
+- Total execution time: 0.5 hours
 
 **By Phase:**
 
 | Phase | Plans | Total | Avg/Plan |
 |-------|-------|-------|----------|
 | 1. Foundation | 2/2 | 25 min | 12.5 min |
+| 2. Data Model | 1/2 | 3 min | 3 min |
 
 **Recent Trend:**
-- Last 5 plans: 12 min, 13 min
-- Trend: —
+- Last 5 plans: 12 min, 13 min, 3 min
+- Trend: ↓
 
 ## Accumulated Context
 
@@ -44,6 +45,8 @@ Recent decisions affecting current work:
 |-------|----------|-----------|
 | 01-02 | Tailwind v4 with Vite plugin | Modern approach, detected v4 installed |
 | 01-02 | Mobile-first breakpoints | Core requirement from PROJECT.md |
+| 02-01 | VueFireFirestoreOptionsAPI module | Compatibility with both API styles |
+| 02-01 | Explicit PlayerSkills interface | Better IDE autocomplete than mapped type |
 
 ### Deferred Issues
 
@@ -56,5 +59,5 @@ None yet.
 ## Session Continuity
 
 Last session: 2026-01-09
-Stopped at: Completed 01-02-PLAN.md (Phase 1 complete)
+Stopped at: Completed 02-01-PLAN.md
 Resume file: None
